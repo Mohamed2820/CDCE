@@ -14,5 +14,5 @@ paths = [
   '''(^|/)config/backup/[^/]*\.decoy$''',
 ]
 regexes = [
-
+  '''sb_publishable_u7_rlr8_3vWbKBwSg3G4cw_XElO6uQM''',
 ]
