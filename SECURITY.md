@@ -28,6 +28,18 @@ branches and already published builds are not patched.
   every push and pull request.
 - Dependabot watches the dependencies.
 
+## The Supabase key in this repository
+
+The app ships a Supabase **publishable** key in `index.html`, and the
+`security/move-supabase-config` branch holds the same key in `config.js`. A
+publishable key is meant to be public: it identifies the project, it does not
+grant access on its own. Everything depends on row level security in the
+Supabase project, so review those policies before treating the data as
+protected. A `service_role` key must never be committed, here or anywhere else.
+
+`.gitleaks.toml` allowlists this one value so the scan does not flag it on every
+run; any other key shape still fails the build.
+
 ## Account security
 
 Two-factor authentication is required on the GitHub account that maintains this
